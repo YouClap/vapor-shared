@@ -60,8 +60,8 @@
         "repositoryURL": "https://github.com/YouClap/GoogleCloudKit.git",
         "state": {
           "branch": null,
-          "revision": "4103a37b8e5a0cdf7d91b6eb78a2e6311903e8c4",
-          "version": "0.1.0"
+          "revision": "90779814f8474c5e69dc84d46a6e40b91426cd74",
+          "version": "0.1.1"
         }
       },
       {
@@ -84,11 +84,11 @@
       },
       {
         "package": "JWT",
-        "repositoryURL": "https://github.com/vapor/jwt-kit.git",
+        "repositoryURL": "https://github.com/vapor/jwt.git",
         "state": {
           "branch": null,
-          "revision": "4265f12b3f2585b8f5792ba6078c2cda0e4043a1",
-          "version": "3.1.1"
+          "revision": "03c8c11f9dd895de2e8edc451a6e375409146a55",
+          "version": "3.1.2"
         }
       },
       {
@@ -141,8 +141,8 @@
         "repositoryURL": "https://github.com/apple/swift-nio.git",
         "state": {
           "branch": null,
-          "revision": "ba7970fe396e8198b84c6c1b44b38a1d4e2eb6bd",
-          "version": "1.14.1"
+          "revision": "546610d52b19be3e19935e0880bb06b9c03f5cef",
+          "version": "1.14.4"
         }
       },
       {
